@@ -24,6 +24,8 @@ API = "https://api.themoviedb.org/3"
 IMG = "https://image.tmdb.org/t/p"
 KEY = os.environ.get("TMDB_API_KEY", "").strip()
 LANG = "es-MX"
+POSTER_SIZE = "w780"     # opciones: w342, w500, w780, original
+BACKDROP_SIZE = "w1280"  # opciones: w780, w1280, original
 
 
 def slugify(text: str) -> str:
@@ -76,9 +78,29 @@ def fetch_meta(title: str, year: str, forced_id: str = "") -> dict | None:
         "estreno": d.get("release_date") or "",
         "director": next((c["name"] for c in crew if c.get("job") == "Director"), ""),
         "reparto": [c["name"] for c in cast[:5]],
-        "poster": f"{IMG}/w500{d['poster_path']}" if d.get("poster_path") else "",
-        "fondo": f"{IMG}/w1280{d['backdrop_path']}" if d.get("backdrop_path") else "",
+        "poster_path": d.get("poster_path") or "",
+        "fondo_path": d.get("backdrop_path") or "",
     }
+
+
+def local_image(slug: str, kind: str, tmdb_path: str, size: str) -> str:
+    """Descarga la imagen a site/img/<kind>/<slug>.jpg (solo si no existe) y devuelve su ruta.
+    Si la descarga falla, devuelve la URL remota para que la página siga mostrándola."""
+    if not tmdb_path:
+        return ""
+    remote = f"{IMG}/{size}{tmdb_path}"
+    rel = f"img/{kind}/{slug}.jpg"
+    dest = ROOT / "site" / rel
+    if not dest.exists():
+        try:
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            with urllib.request.urlopen(remote, timeout=30) as r:
+                dest.write_bytes(r.read())
+            print(f"Imagen: {rel}")
+        except Exception as e:
+            print(f"::warning::No se pudo descargar {remote}: {e}")
+            return remote
+    return rel
 
 
 def main():
@@ -122,7 +144,9 @@ def main():
             "archivo": url.rsplit("/", 1)[-1] if available else "",
             **{k: meta.get(k, d) for k, d in (
                 ("lema", ""), ("sinopsis", ""), ("generos", []), ("valoracion", 0),
-                ("director", ""), ("reparto", []), ("poster", ""), ("fondo", ""))},
+                ("director", ""), ("reparto", []))},
+            "poster": local_image(slug, "posters", meta.get("poster_path", ""), POSTER_SIZE),
+            "fondo": local_image(slug, "fondos", meta.get("fondo_path", ""), BACKDROP_SIZE),
         })
 
     CACHE_PATH.parent.mkdir(exist_ok=True)
