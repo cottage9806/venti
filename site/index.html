@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="es-419">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doblajes Latino</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#17121f; --panel:#221a2e; --panel-2:#2c2239; --line:#3a2d4d;
+  --text:#f4eefc; --muted:#a99dbf; --accent:#ffb23e; --accent-ink:#2a1a00;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Figtree",system-ui,sans-serif;
+  --pad:clamp(16px,4vw,48px);
+}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg);color:var(--text);font:400 16px/1.55 var(--body);scroll-behavior:smooth}
+body{min-height:100vh;display:flex;flex-direction:column}
+button,input,select{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* barra superior */
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:20px;padding:12px var(--pad);
+  background:rgba(23,18,31,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{font:800 1.35rem/1 var(--display);letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.logo b{color:var(--accent);font-weight:800}
+.search{flex:1;max-width:460px;margin-left:auto;position:relative}
+.search input{width:100%;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);outline:none}
+.search input:focus{border-color:var(--accent)}
+.search input::placeholder{color:var(--muted)}
+
+/* portada principal */
+.hero{position:relative;min-height:min(68vh,560px);display:flex;align-items:flex-end;padding:var(--pad);overflow:hidden;
+  background:linear-gradient(135deg,#3b2a57,#17121f 70%)}
+.hero::before{content:"";position:absolute;inset:0;background:var(--fondo,none) center/cover;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(0deg,var(--bg) 4%,transparent 60%),linear-gradient(90deg,var(--bg) 0%,rgba(23,18,31,.15) 70%)}
+.hero > div{position:relative;z-index:1;max-width:640px}
+.hero h1{font:800 clamp(2.2rem,6vw,4.4rem)/.98 var(--display);letter-spacing:-.035em;text-wrap:balance}
+.hero p{margin:14px 0 22px;color:#dcd2ec;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag{padding:3px 11px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);font-size:.85rem;color:#e9e0f7}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;border:1px solid var(--line);
+  background:var(--panel-2);font-weight:600;text-decoration:none;cursor:pointer;transition:transform .12s,background .12s}
+.btn:hover{background:#38294a}.btn:active{transform:scale(.97)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.main:hover{background:#ffc064}
+.btn[aria-disabled=true]{opacity:.55;pointer-events:none}
+.btn svg{width:18px;height:18px}
+
+/* filtros */
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:22px var(--pad) 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;flex:1}
+.chip{padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer;color:var(--muted)}
+.chip:hover{color:var(--text)}
+.chip[aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text);font-weight:600}
+select{padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel)}
+.count{padding:0 var(--pad);color:var(--muted);font-size:.9rem}
+
+/* cuadrícula */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:22px 18px;padding:16px var(--pad) 56px}
+.card{all:unset;display:flex;flex-direction:column;justify-content:flex-start;cursor:pointer;border-radius:12px}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.poster{position:relative;aspect-ratio:2/3;border-radius:12px;overflow:hidden;background:var(--panel);
+  box-shadow:0 0 0 1px var(--line);transition:transform .18s,box-shadow .18s}
+.card:hover .poster{transform:translateY(-4px);box-shadow:0 0 0 2px var(--accent),0 14px 30px rgba(0,0,0,.45)}
+.poster img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{width:100%;height:100%;display:flex;align-items:flex-end;padding:14px;font:700 1.15rem/1.1 var(--display);letter-spacing:-.02em}
+.badge{position:absolute;left:8px;bottom:8px;padding:2px 9px;border-radius:999px;font-size:.78rem;font-weight:600;
+  background:rgba(23,18,31,.85);border:1px solid var(--line)}
+.rate{position:absolute;right:8px;top:8px;padding:2px 8px;border-radius:8px;font-size:.78rem;font-weight:700;background:var(--accent);color:var(--accent-ink)}
+.card h3{margin-top:10px;font:600 .98rem/1.3 var(--body)}
+.card small{color:var(--muted)}
+.empty{grid-column:1/-1;text-align:center;padding:60px 0;color:var(--muted)}
+.empty .btn{margin-top:14px}
+
+/* detalle */
+dialog{width:min(920px,calc(100% - 24px));max-height:calc(100% - 24px);padding:0;border:1px solid var(--line);border-radius:18px;
+  background:var(--panel);color:var(--text);overflow:auto;margin:auto}
+dialog::backdrop{background:rgba(8,5,13,.78);backdrop-filter:blur(4px)}
+dialog[open]{animation:pop .18s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}}
+.d-top{position:relative;min-height:220px;background:var(--fondo,none) center/cover,linear-gradient(135deg,#3b2a57,#221a2e)}
+.d-top::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--panel),transparent 75%)}
+.close{position:absolute;right:14px;top:14px;z-index:2;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);
+  background:rgba(23,18,31,.8);cursor:pointer;font-size:1.2rem;line-height:1}
+.d-body{display:grid;grid-template-columns:200px 1fr;gap:28px;padding:0 clamp(18px,4vw,36px) 32px;margin-top:-110px;position:relative;z-index:1}
+.d-body .poster{box-shadow:0 10px 30px rgba(0,0,0,.5),0 0 0 1px var(--line)}
+.d-body h2{font:800 clamp(1.7rem,4vw,2.5rem)/1.02 var(--display);letter-spacing:-.03em;margin-top:112px}
+.orig{color:var(--muted);margin-top:4px}
+.lema{font-style:italic;color:#cfc3e3;margin-top:12px}
+.sin{margin-top:14px;max-width:62ch}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1px;margin:22px 0;background:var(--line);
+  border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.specs div{background:var(--panel-2);padding:10px 14px}
+.specs dt{font-size:.8rem;color:var(--muted)}
+.specs dd{margin:0;font-weight:600}
+.meta{color:var(--muted);font-size:.93rem}
+.meta b{color:var(--text);font-weight:600}
+.file{margin-top:8px;font-size:.82rem;color:var(--muted);word-break:break-all}
+
+footer{margin-top:auto;padding:24px var(--pad);border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}
+
+@media(max-width:700px){
+  .bar{gap:12px}.logo{font-size:1.1rem}
+  .d-body{grid-template-columns:1fr;margin-top:-70px}
+  .d-body .poster{width:130px}.d-body h2{margin-top:0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a class="logo" href="#/" id="home">Doblajes <b>Latino</b></a>
+  <label class="search"><span hidden>Buscar</span>
+    <input id="q" type="search" placeholder="Buscar por título, actor o director" autocomplete="off">
+  </label>
+</header>
+
+<section class="hero" id="hero" hidden></section>
+
+<div class="tools">
+  <div class="chips" id="chips" role="group" aria-label="Géneros"></div>
+  <select id="codec" aria-label="Códec"></select>
+  <select id="sort" aria-label="Ordenar">
+    <option value="reciente">Más recientes</option>
+    <option value="az">A–Z</option>
+    <option value="valoracion">Mejor valoradas</option>
+    <option value="antigua">Más antiguas</option>
+  </select>
+</div>
+<p class="count" id="count" aria-live="polite"></p>
+<main class="grid" id="grid"></main>
+
+<dialog id="dlg" aria-label="Detalle de la película"></dialog>
+
+<footer id="foot"></footer>
+
+<script src="catalog.js"></script>
+<script>
+const DATA = (window.CATALOGO && window.CATALOGO.items) || [];
+const $ = s => document.querySelector(s);
+const norm = s => (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const safeUrl = u => /^https:\/\//.test(u) ? u : "";
+const state = { q: "", genre: "", codec: "", sort: "reciente" };
+
+const ICON_DL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>';
+
+/* utilidades de DOM: todo el texto entra como textContent */
+function el(tag, attrs = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") n.className = v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else if (v !== false && v != null) n.setAttribute(k, v);
+  }
+  for (const c of kids.flat()) if (c != null) n.append(c);
+  return n;
+}
+const hue = s => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 360, 7);
+
+function poster(m) {
+  const box = el("div", { class: "poster" });
+  if (m.poster) box.append(el("img", { src: m.poster, alt: `Póster de ${m.titulo}`, loading: "lazy" }));
+  else {
+    const h = hue(m.id), ph = el("div", { class: "ph" }, m.titulo);
+    ph.style.background = `linear-gradient(160deg,hsl(${h} 45% 32%),hsl(${(h + 50) % 360} 40% 16%))`;
+    box.append(ph);
+  }
+  return box;
+}
+
+function dlButton(m) {
+  const ok = safeUrl(m.url);
+  return el("a", { class: "btn main", href: ok || null, "aria-disabled": ok ? null : "true",
+    rel: "noopener", download: ok ? "" : null }, ...(ok ? [iconNode(), "Descargar audio"] : ["Pendiente"]));
+}
+function iconNode() { const s = el("span"); s.innerHTML = ICON_DL; return s.firstChild; }
+
+/* filtros */
+function visible() {
+  const q = norm(state.q);
+  let list = DATA.filter(m =>
+    (!state.genre || m.generos.includes(state.genre)) &&
+    (!state.codec || m.codec === state.codec) &&
+    (!q || norm([m.titulo, m.titulo_original, m.anio, m.director, ...m.reparto].join(" ")).includes(q)));
+  const by = {
+    reciente: (a, b) => b.anio - a.anio || a.titulo.localeCompare(b.titulo, "es"),
+    antigua: (a, b) => a.anio - b.anio || a.titulo.localeCompare(b.titulo, "es"),
+    az: (a, b) => a.titulo.localeCompare(b.titulo, "es"),
+    valoracion: (a, b) => b.valoracion - a.valoracion,
+  }[state.sort];
+  return list.sort(by);
+}
+
+function renderGrid() {
+  const list = visible(), grid = $("#grid");
+  grid.replaceChildren();
+  $("#count").textContent = `${list.length} ${list.length === 1 ? "película" : "películas"}`;
+  if (!list.length) {
+    grid.append(el("div", { class: "empty" },
+      el("p", {}, "No hay resultados con esos filtros."),
+      el("button", { class: "btn", onclick: resetFilters }, "Quitar filtros")));
+    return;
+  }
+  for (const m of list) {
+    const p = poster(m);
+    if (m.valoracion) p.append(el("span", { class: "rate" }, m.valoracion.toFixed(1)));
+    if (!m.url) p.append(el("span", { class: "badge" }, "Pendiente"));
+    grid.append(el("button", { class: "card", onclick: () => { location.hash = `#/${m.id}`; } },
+      p, el("h3", {}, m.titulo), el("small", {}, `${m.anio}  ${m.codec} ${m.canales}`)));
+  }
+}
+
+function resetFilters() {
+  Object.assign(state, { q: "", genre: "", codec: "" });
+  $("#q").value = ""; $("#codec").value = ""; renderChips(); renderGrid();
+}
+
+function renderChips() {
+  const genres = [...new Set(DATA.flatMap(m => m.generos))].sort((a, b) => a.localeCompare(b, "es"));
+  const box = $("#chips"); box.replaceChildren();
+  if (!genres.length) return;
+  for (const g of ["", ...genres]) {
+    box.append(el("button", { class: "chip", "aria-pressed": String(state.genre === g),
+      onclick: () => { state.genre = g; renderChips(); renderGrid(); } }, g || "Todos"));
+  }
+}
+
+/* portada: la película más reciente que ya tenga descarga */
+function renderHero() {
+  const pick = [...DATA].filter(m => m.url).sort((a, b) => b.anio - a.anio)[0];
+  const hero = $("#hero");
+  if (!pick) return;
+  hero.hidden = false;
+  hero.style.setProperty("--fondo", pick.fondo ? `url("${pick.fondo}")` : "none");
+  hero.append(el("div", {},
+    el("h1", {}, pick.titulo),
+    pick.sinopsis ? el("p", {}, pick.sinopsis) : el("p", {}, `${pick.anio} · ${pick.edicion}`),
+    el("div", { class: "actions" }, dlButton(pick),
+      el("button", { class: "btn", onclick: () => { location.hash = `#/${pick.id}`; } }, "Más información")),
+    el("div", { class: "tags" }, ...[pick.anio, ...pick.generos.slice(0, 3), `${pick.codec} ${pick.canales}`]
+      .map(t => el("span", { class: "tag" }, String(t))))));
+}
+
+/* detalle (ruta #/<id>) */
+const dlg = $("#dlg");
+function openDetail(m) {
+  dlg.style.setProperty("--fondo", m.fondo ? `url("${m.fondo}")` : "none");
+  const spec = (k, v) => el("div", {}, el("dt", {}, k), el("dd", {}, v));
+  const line = (k, v) => v && v.length ? el("p", { class: "meta" }, el("b", {}, k + ": "), Array.isArray(v) ? v.join(", ") : v) : null;
+  dlg.replaceChildren(
+    el("div", { class: "d-top" }, el("button", { class: "close", "aria-label": "Cerrar", onclick: () => dlg.close() }, "×")),
+    el("div", { class: "d-body" },
+      poster(m),
+      el("div", {},
+        el("h2", {}, m.titulo),
+        m.titulo_original !== m.titulo ? el("p", { class: "orig" }, `Título original: ${m.titulo_original}`) : null,
+        m.lema ? el("p", { class: "lema" }, m.lema) : null,
+        el("p", { class: "sin" }, m.sinopsis || "Sin sinopsis disponible todavía."),
+        el("dl", { class: "specs" },
+          spec("Año", String(m.anio)), spec("Edición", m.edicion),
+          spec("Audio", `${m.codec} ${m.canales}`), spec("Cuadros", `${m.fps} fps`),
+          spec("Duración", m.duracion)),
+        line("Géneros", m.generos), line("Dirección", m.director), line("Reparto", m.reparto),
+        el("div", { class: "actions", style: "margin-top:20px" }, dlButton(m)),
+        m.archivo ? el("p", { class: "file" }, m.archivo) : null)));
+  if (!dlg.open) dlg.showModal();
+  document.title = `${m.titulo} · Doblajes Latino`;
+}
+
+function route() {
+  const id = location.hash.replace(/^#\//, "");
+  const m = id && DATA.find(x => x.id === id);
+  if (m) openDetail(m);
+  else { if (dlg.open) dlg.close(); document.title = "Doblajes Latino"; }
+}
+dlg.addEventListener("close", () => { if (location.hash !== "#/" && location.hash) history.replaceState(null, "", "#/"); document.title = "Doblajes Latino"; });
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+addEventListener("hashchange", route);
+
+/* arranque */
+(function init() {
+  const codecs = [...new Set(DATA.map(m => m.codec))].sort();
+  $("#codec").append(el("option", { value: "" }, "Todos los códecs"), ...codecs.map(c => el("option", { value: c }, c)));
+  $("#codec").onchange = e => { state.codec = e.target.value; renderGrid(); };
+  $("#sort").onchange = e => { state.sort = e.target.value; renderGrid(); };
+  $("#q").oninput = e => { state.q = e.target.value; renderGrid(); };
+  $("#home").onclick = () => { resetFilters(); };
+  $("#foot").textContent = DATA.length
+    ? `Actualizado el ${window.CATALOGO.generado}. Datos e imágenes de TMDB; este sitio no está avalado ni certificado por TMDB.`
+    : "No hay datos: ejecuta scripts/build_site.py para generar catalog.js.";
+  renderChips(); renderHero(); renderGrid(); route();
+})();
+</script>
+</body>
+</html>
