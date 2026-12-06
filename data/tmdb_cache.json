@@ -124,5 +124,501 @@
   ],
   "poster_path": "/x8ygUQ4YNd8iy0oEusS1bHI08A6.jpg",
   "fondo_path": "/zTnAnYIn0Iv3cn0ZHlzLhou3ybm.jpg"
+ },
+ "1917-2019": {
+  "tmdb_id": 530915,
+  "titulo": "1917",
+  "titulo_original": "1917",
+  "lema": "",
+  "sinopsis": "En lo más crudo de la Primera Guerra Mundial, dos jóvenes soldados británicos, Schofield y Blake reciben una misión aparentemente imposible. En una carrera contrarreloj, deberán atravesar el territorio enemigo para entregar un mensaje que evitará un mortífero ataque contra cientos de soldados, entre ellos el propio hermano de Blake.",
+  "generos": [
+   "Bélica",
+   "Drama",
+   "Historia"
+  ],
+  "valoracion": 8.0,
+  "runtime": 119,
+  "estreno": "2019-12-25",
+  "director": "Sam Mendes",
+  "reparto": [
+   "George MacKay",
+   "Dean-Charles Chapman",
+   "Mark Strong",
+   "Andrew Scott",
+   "Richard Madden"
+  ],
+  "poster_path": "/aeCHv2Cwmum1Wc8a4NiGogdDDoA.jpg",
+  "fondo_path": "/2lBOQK06tltt8SQaswgb8d657Mv.jpg"
+ },
+ "call-of-the-wild-2009": {
+  "tmdb_id": 27906,
+  "titulo": "El llamado de la selva",
+  "titulo_original": "Call of the Wild",
+  "lema": "",
+  "sinopsis": "La joven Ryan Hale (Ariel Gade) va a pasar las vacaciones con su abuelo (Christopher Lloyd) a Alaska, en medio de enormes bosques y montañas nevadas. Un día aparece herido un perro lobo husky, guía de trineos. Entonces Ryan decide cuidarlo y entrenarlo para participar en una larga travesía en donde hay en juego un importante premio. Revisión moderna en 3D de la novela de aventuras de Jack London.",
+  "generos": [
+   "Aventura"
+  ],
+  "valoracion": 5.9,
+  "runtime": 87,
+  "estreno": "2009-06-12",
+  "director": "Richard Gabai",
+  "reparto": [
+   "Christopher Lloyd",
+   "Ariel Gade",
+   "Kameron Knox",
+   "Timothy Bottoms",
+   "Devon Graye"
+  ],
+  "poster_path": "/3hGtJNKsvRmadTWpZgoK29g3Bkf.jpg",
+  "fondo_path": "/v46tTYpvpmOSTl4zs3l7m8vjvvv.jpg"
+ },
+ "clayface-2026": {
+  "tmdb_id": 1400940,
+  "titulo": "Clayface",
+  "titulo_original": "Clayface",
+  "lema": "Mira al miedo a la cara.",
+  "sinopsis": "Para mantener su relevancia como actor de películas clase B, Matt Hagen se inyecta una sustancia solo para descubrir que puede remodelar su rostro y su forma.",
+  "generos": [
+   "Terror",
+   "Suspense",
+   "Ciencia ficción"
+  ],
+  "valoracion": 7.6,
+  "runtime": 109,
+  "estreno": "2026-10-19",
+  "director": "James Watkins",
+  "reparto": [
+   "Tom Rhys Harries",
+   "Naomi Ackie",
+   "Eddie Marsan",
+   "Max Minghella",
+   "David Dencik"
+  ],
+  "poster_path": "/avCm6vJzdIz9SCIZJ2CuBupGWDQ.jpg",
+  "fondo_path": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg"
+ },
+ "cowboy-bebop-the-movie-2001": {
+  "tmdb_id": 11299,
+  "titulo": "Cowboy Bebop, la película: Llamando a las puertas del cielo",
+  "titulo_original": "カウボーイビバップ 天国の扉",
+  "lema": "",
+  "sinopsis": "Marte, año 2071, poco antes del día de Halloween. Un camión cisterna lleno de productos químicos hace explosión en una de las calles más importantes de la ciudad, liberando un nuevo virus letal que acaba con la vida de cientos de personas. Las autoridades, temiendo un nuevo ataque aún más destructivo, fijan una recompensa millonaria para quien capture a los responsables. Mientras tanto, en la nave \"Bebop\", Spike y su banda de cazadores de recompensas están aburridos y sin dinero, hasta que conocen la noticia de la recompensa...",
+  "generos": [
+   "Acción",
+   "Animación",
+   "Ciencia ficción"
+  ],
+  "valoracion": 7.7,
+  "runtime": 115,
+  "estreno": "2001-09-01",
+  "director": "渡辺信一郎",
+  "reparto": [
+   "山寺宏一",
+   "石塚運昇",
+   "多田葵",
+   "小林愛",
+   "林原めぐみ"
+  ],
+  "poster_path": "/rQXAoHhSV0j7uSXODEaowR7QEkr.jpg",
+  "fondo_path": "/19EKawKy1Z7nUJMhQE28XBL6Guc.jpg"
+ },
+ "coyote-vs-acme-2026": {
+  "tmdb_id": 1204680,
+  "titulo": "Coyote vs. Acme",
+  "titulo_original": "Coyote vs. Acme",
+  "lema": "La película que ACME no quiere que veas.",
+  "sinopsis": "Luego de que los productos Acme le fallan demasiadas veces en su tenaz búsqueda del Correcaminos, Wile E. Coyote decide contratar a un abogado especializado en vallas publicitarias para demandar a Acme Corporation.",
+  "generos": [
+   "Comedia",
+   "Aventura",
+   "Familia",
+   "Animación"
+  ],
+  "valoracion": 8.1,
+  "runtime": 103,
+  "estreno": "2026-08-20",
+  "director": "Dave Green",
+  "reparto": [
+   "Will Forte",
+   "Lana Condor",
+   "John Cena",
+   "Tone Bell",
+   "Martha Kelly"
+  ],
+  "poster_path": "/e4P8CIoffzsyjTm9e6U87Mng2CU.jpg",
+  "fondo_path": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg"
+ },
+ "escape-clause-1996": {
+  "tmdb_id": 155724,
+  "titulo": "Escape Clause",
+  "titulo_original": "Escape Clause",
+  "lema": "",
+  "sinopsis": "Un marido descubre gracias a un hombre misterioso que su mujer pagó para que lo mataran. Pero después de que el misterioso sicario y la mujer acaben muertos, la investigación pronto da un giro sorprendente.",
+  "generos": [
+   "Suspense",
+   "Película de TV"
+  ],
+  "valoracion": 4.8,
+  "runtime": 99,
+  "estreno": "1996-07-14",
+  "director": "Brian Trenchard-Smith",
+  "reparto": [
+   "Andrew McCarthy",
+   "Paul Sorvino",
+   "Connie Britton",
+   "Kate McNeil",
+   "Stan Egi"
+  ],
+  "poster_path": "/4zQrDPSahAocYAiLTlpabdU7e9g.jpg",
+  "fondo_path": "/s3Aaw3aHNkfOQ60mkKfBhz3DlDb.jpg"
+ },
+ "forgotten-island-2026": {
+  "tmdb_id": 1465063,
+  "titulo": "La isla olvidada",
+  "titulo_original": "Forgotten Island",
+  "lema": "Sin dejar ningún recuerdo atrás.",
+  "sinopsis": "Jo y Raissa se encuentran varadas en el fantástico mundo de la isla olvidada de Nakali. Descubren que su única forma de volver a casa podría ser a costa de toda una vida de recuerdos y emociones.",
+  "generos": [
+   "Animación",
+   "Fantasía",
+   "Aventura",
+   "Familia",
+   "Comedia"
+  ],
+  "valoracion": 8.0,
+  "runtime": 109,
+  "estreno": "2026-09-10",
+  "director": "Januel Mercado",
+  "reparto": [
+   "H.E.R.",
+   "Liza Soberano",
+   "Dave Franco",
+   "Jenny Slate",
+   "Manny Jacinto"
+  ],
+  "poster_path": "/clw1EmN6OA0AtogU6iFCwBZSCp1.jpg",
+  "fondo_path": "/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg"
+ },
+ "resident-evil-2026": {
+  "tmdb_id": 1423191,
+  "titulo": "Resident Evil: Noche cero",
+  "titulo_original": "Resident Evil",
+  "lema": "Una nueva era de maldad.",
+  "sinopsis": "Un desafortunado mensajero, encargado de entregar un paquete a un hospital remoto, se ve atrapado en medio de un brote y debe luchar contra hordas de criaturas mutantes para sobrevivir.",
+  "generos": [
+   "Terror",
+   "Ciencia ficción",
+   "Aventura"
+  ],
+  "valoracion": 7.5,
+  "runtime": 94,
+  "estreno": "2026-09-16",
+  "director": "Zach Cregger",
+  "reparto": [
+   "Austin Abrams",
+   "Paul Walter Hauser",
+   "Kali Reis",
+   "Zach Cherry",
+   "Johnno Wilson"
+  ],
+  "poster_path": "/x0Sh6CnmHwWftPMQNalIFmb2io0.jpg",
+  "fondo_path": "/vqNSvCFknXObgqn7nOFrJVEeGht.jpg"
+ },
+ "scary-movie-2000": {
+  "tmdb_id": 4247,
+  "titulo": "Una película de miedo",
+  "titulo_original": "Scary Movie",
+  "lema": "Sin piedad. Sin vergüenza. Sin secuela.",
+  "sinopsis": "Un grupo de adolescentes de aspecto familiar se ve acosado por un asesino enmascarado más que reconocible. A medida que aumentan las víctimas y las risas se multiplican, ninguna de tus películas de terror favoritas escapa a la mordaz sátira de esta parodia desternillante.",
+  "generos": [
+   "Comedia"
+  ],
+  "valoracion": 6.4,
+  "runtime": 88,
+  "estreno": "2000-07-07",
+  "director": "Keenen Ivory Wayans",
+  "reparto": [
+   "Anna Faris",
+   "Regina Hall",
+   "Marlon Wayans",
+   "Shawn Wayans",
+   "Jon Abrahams"
+  ],
+  "poster_path": "/kfAiQqJGnfbQj52Bna7Ohlu04y3.jpg",
+  "fondo_path": "/m5dA4JZsj78EBTa2D6imWOAebwB.jpg"
+ },
+ "the-hangover-2009": {
+  "tmdb_id": 18785,
+  "titulo": "¿Qué Pasó Ayer?",
+  "titulo_original": "The Hangover",
+  "lema": "Hay quienes, simplemente, no pueden estar en Las Vegas.",
+  "sinopsis": "El novio y tres amigos organizan una despedida de soltero en Las Vegas. Como era de esperar, a la mañana siguiente tienen una resaca tan monumental que no pueden recordar nada de lo ocurrido la noche anterior. Lo más extraordinario es que el novio ha desaparecido y en la suite del hotel se encuentran un tigre y un bebé.",
+  "generos": [
+   "Comedia"
+  ],
+  "valoracion": 7.3,
+  "runtime": 100,
+  "estreno": "2009-06-02",
+  "director": "Todd Phillips",
+  "reparto": [
+   "Bradley Cooper",
+   "Ed Helms",
+   "Zach Galifianakis",
+   "Justin Bartha",
+   "Heather Graham"
+  ],
+  "poster_path": "/kZaaJQEi7n3mrBct1H3l2g45Ijb.jpg",
+  "fondo_path": "/iuRVt8tFiXDPGgzavhuSa3QHRxD.jpg"
+ },
+ "the-hangover-ii-2011": {
+  "tmdb_id": 45243,
+  "titulo": "¿Qué Pasó Ayer? Parte II",
+  "titulo_original": "The Hangover Part II",
+  "lema": "La manada regresa.",
+  "sinopsis": "El grupo viaja a Tailandia para la boda de Stu. Tras el desastre de su despedida de soltero en Las Vegas el año pasado, Stu prefiere ir a lo seguro con un tranquilo brunch preboda. Sin embargo, nada sale según lo planeado y Bangkok se convierte en el escenario perfecto para otra aventura con este grupo tan alocado.",
+  "generos": [
+   "Comedia"
+  ],
+  "valoracion": 6.5,
+  "runtime": 102,
+  "estreno": "2011-05-25",
+  "director": "Todd Phillips",
+  "reparto": [
+   "Bradley Cooper",
+   "Ed Helms",
+   "Zach Galifianakis",
+   "Justin Bartha",
+   "Mason Lee"
+  ],
+  "poster_path": "/dzaVnS19yDTkkGZRlf89sND75i7.jpg",
+  "fondo_path": "/aGmsekNU5cMOkJMpbdRutkvmVMl.jpg"
+ },
+ "the-hangover-iii-2013": {
+  "tmdb_id": 109439,
+  "titulo": "¿Qué Pasó Ayer? Parte III",
+  "titulo_original": "The Hangover Part III",
+  "lema": "Todo tiene un fin.",
+  "sinopsis": "Tras la inesperada muerte de su padre, Alan es llevado por sus amigos Phil, Stu y Doug a un centro especializado para que mejore. Esta vez no hay boda ni fiesta de despedida, pues que cuando estos chicos salen a la carretera, y sobre todo cuando aparece Chow… la suerte está echada.",
+  "generos": [
+   "Comedia"
+  ],
+  "valoracion": 6.2,
+  "runtime": 100,
+  "estreno": "2013-05-23",
+  "director": "Todd Phillips",
+  "reparto": [
+   "Bradley Cooper",
+   "Ed Helms",
+   "Zach Galifianakis",
+   "Justin Bartha",
+   "Ken Jeong"
+  ],
+  "poster_path": "/1goOfrB3ZRnoJenHHIDqiskMi9q.jpg",
+  "fondo_path": "/o8ZS811VjYbBi4pRYwILLdWCVey.jpg"
+ },
+ "the-odyssey-2026": {
+  "tmdb_id": 1368337,
+  "titulo": "La Odisea",
+  "titulo_original": "The Odyssey",
+  "lema": "Desafiar a los dioses.",
+  "sinopsis": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite.",
+  "generos": [
+   "Aventura",
+   "Acción",
+   "Fantasía"
+  ],
+  "valoracion": 8.0,
+  "runtime": 173,
+  "estreno": "2026-07-15",
+  "director": "Christopher Nolan",
+  "reparto": [
+   "Matt Damon",
+   "Tom Holland",
+   "Anne Hathaway",
+   "Robert Pattinson",
+   "Himesh Patel"
+  ],
+  "poster_path": "/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg",
+  "fondo_path": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg"
+ },
+ "the-social-reckoning-2026": {
+  "tmdb_id": 1281331,
+  "titulo": "El poder de la red",
+  "titulo_original": "The Social Reckoning",
+  "lema": "Hace mucho pasamos la etapa de hacer amigos.",
+  "sinopsis": "Explora las prácticas internas de Facebook, la difusión de información falsa, el impacto en la salud mental de los adolescentes y la conexión con los eventos del 6 de enero en el Capitolio.",
+  "generos": [
+   "Drama",
+   "Suspense"
+  ],
+  "valoracion": 6.8,
+  "runtime": 113,
+  "estreno": "2026-10-07",
+  "director": "Aaron Sorkin",
+  "reparto": [
+   "Mikey Madison",
+   "Jeremy Allen White",
+   "Jeremy Strong",
+   "Betty Gilpin",
+   "Wunmi Mosaku"
+  ],
+  "poster_path": "/i1oqIRjI7DKhHBtJkWu1qbPDUoJ.jpg",
+  "fondo_path": "/ycqTwRV7jUxjMospXxKTVS74nft.jpg"
+ },
+ "the-super-mario-galaxy-movie-2026": {
+  "tmdb_id": 1226863,
+  "titulo": "Super Mario Galaxy: La película",
+  "titulo_original": "The Super Mario Galaxy Movie",
+  "lema": "La galaxia te espera.",
+  "sinopsis": "Mario y Luigi se enfrentan una nueva amenaza: Bowser Jr., quién está decidido liberar a su padre del cautiverio y restaurar el legado familiar. Junto con nuevos y viejos compañeros, los hermanos viajan a través de las estrellas para detener la cruzada del joven heredero.",
+  "generos": [
+   "Familia",
+   "Comedia",
+   "Aventura",
+   "Fantasía",
+   "Animación"
+  ],
+  "valoracion": 8.2,
+  "runtime": 98,
+  "estreno": "2026-04-01",
+  "director": "Michael Jelenic",
+  "reparto": [
+   "Chris Pratt",
+   "Charlie Day",
+   "Anya Taylor-Joy",
+   "Jack Black",
+   "Keegan-Michael Key"
+  ],
+  "poster_path": "/4Js0gYWxuvTN6b8iAaSF1cSQzBs.jpg",
+  "fondo_path": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg"
+ },
+ "toy-story-1995": {
+  "tmdb_id": 862,
+  "titulo": "Toy Story",
+  "titulo_original": "Toy Story",
+  "lema": "Bienvenido a un mundo asombroso donde los juguetes juegan mientras sus dueños no están.",
+  "sinopsis": "Un muñeco vaquero se siente profundamente amenazado y celoso cuando una nueva figura del hombre del espacio lo suplanta como juguete principal en el cuarto de un niño.",
+  "generos": [
+   "Familia",
+   "Comedia",
+   "Animación",
+   "Aventura"
+  ],
+  "valoracion": 8.0,
+  "runtime": 81,
+  "estreno": "1995-11-22",
+  "director": "John Lasseter",
+  "reparto": [
+   "Tom Hanks",
+   "Tim Allen",
+   "Don Rickles",
+   "Jim Varney",
+   "Wallace Shawn"
+  ],
+  "poster_path": "/p05ZMpMiigegGLqS5XxnmyG15iH.jpg",
+  "fondo_path": "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg"
+ },
+ "toy-story-2-1999": {
+  "tmdb_id": 863,
+  "titulo": "Toy Story 2",
+  "titulo_original": "Toy Story 2",
+  "lema": "Reúnete con viejos amigos y conoce a otros nuevos.",
+  "sinopsis": "Cuando Woody es robado por un coleccionista de juguetes, Buzz y sus amigos emprenden una misión de rescate para salvar a Woody antes de que se convierta en una propiedad de un museo de juguetes con su pandilla de redadas Jessie, el oloroso Pete y Tiro al blanco.",
+  "generos": [
+   "Animación",
+   "Comedia",
+   "Familia"
+  ],
+  "valoracion": 7.6,
+  "runtime": 99,
+  "estreno": "1999-10-30",
+  "director": "John Lasseter",
+  "reparto": [
+   "Tom Hanks",
+   "Tim Allen",
+   "Joan Cusack",
+   "Kelsey Grammer",
+   "Don Rickles"
+  ],
+  "poster_path": "/ig04sol7lYflNuEsoAjKGjf5hIL.jpg",
+  "fondo_path": "/nsfVr4QbbunUrHINN9N7JdVAMTf.jpg"
+ },
+ "toy-story-3-2010": {
+  "tmdb_id": 10193,
+  "titulo": "Toy Story 3",
+  "titulo_original": "Toy Story 3",
+  "lema": "Woody, Buzz Lightyear y el resto de los juguetes regresan para una nueva aventura.",
+  "sinopsis": "Los juguetes son entregados por error a una guardería en lugar del ático justo antes de que Andy se vaya a la universidad, y depende de Woody convencer a los otros juguetes de que no fueron abandonados y volver a casa.",
+  "generos": [
+   "Animación",
+   "Familia",
+   "Comedia"
+  ],
+  "valoracion": 7.8,
+  "runtime": 103,
+  "estreno": "2010-06-16",
+  "director": "Lee Unkrich",
+  "reparto": [
+   "Tom Hanks",
+   "Tim Allen",
+   "Joan Cusack",
+   "Don Rickles",
+   "Wallace Shawn"
+  ],
+  "poster_path": "/ntoCb04GqfsGHyeGvYygvWp4VMP.jpg",
+  "fondo_path": "/wE5JGzujfvDPMIfFjJyrhXFjZLc.jpg"
+ },
+ "toy-story-4-2019": {
+  "tmdb_id": 301528,
+  "titulo": "Toy Story 4",
+  "titulo_original": "Toy Story 4",
+  "lema": "Woody termina en un inesperado reencuentro con su vieja amiga perdida Bo Peep.",
+  "sinopsis": "Cuando un nuevo juguete llamado «Forky» se une a Woody y a la pandilla, un viaje por carretera junto a viejos y nuevos amigos revela lo grande que puede ser el mundo para un juguete.",
+  "generos": [
+   "Familia",
+   "Comedia",
+   "Animación",
+   "Aventura"
+  ],
+  "valoracion": 7.5,
+  "runtime": 100,
+  "estreno": "2019-06-19",
+  "director": "Josh Cooley",
+  "reparto": [
+   "Tom Hanks",
+   "Tim Allen",
+   "Annie Potts",
+   "Tony Hale",
+   "Keegan-Michael Key"
+  ],
+  "poster_path": "/yF1vPDuHVrAUMX5dy1tVMbAjkEL.jpg",
+  "fondo_path": "/q62bpQ67qaXY0u6b2wFEnQYIbPd.jpg"
+ },
+ "toy-story-5-2026": {
+  "tmdb_id": 1084244,
+  "titulo": "Toy Story 5",
+  "titulo_original": "Toy Story 5",
+  "lema": "Se activó.",
+  "sinopsis": "Cuando Woody logra regresar con Buzz, Jessie y el resto de la pandilla, descubren una nueva amenaza: la tecnología. Un nuevo tiempo de juego para los niños.",
+  "generos": [
+   "Animación",
+   "Familia",
+   "Comedia",
+   "Aventura"
+  ],
+  "valoracion": 8.2,
+  "runtime": 102,
+  "estreno": "2026-06-17",
+  "director": "Andrew Stanton",
+  "reparto": [
+   "Joan Cusack",
+   "Tom Hanks",
+   "Tim Allen",
+   "Conan O'Brien",
+   "Scarlett Spears"
+  ],
+  "poster_path": "/zkQmhKTszD48vEcjIfwAlqLnGSr.jpg",
+  "fondo_path": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg"
  }
 }
