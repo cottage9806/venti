@@ -1261,7 +1261,7 @@ footer{
     // pie de página (atribución TMDB)
     const gen = window.CATALOGO && window.CATALOGO.generado ? window.CATALOGO.generado : "";
     $("#foot").innerHTML = DATA.length
-      ? `<span>Actualizado el <span class="mono">${esc(gen)}</span> · <span class="num">${DATA.length}</span> pistas en catálogo.</span><span>Datos e imágenes de TMDB; este sitio no está avalado ni certificado por TMDB.</span>`
+      ? `<span>Actualizado el <span class="mono">${esc(gen)}</span> · <span class="num">${DATA.length}</span> pistas en catálogo.</span>`
       : `<span>No hay datos: ejecuta <code>scripts/build_site.py</code> para generar <code>catalog.js</code>.</span>`;
 
     buildHero();
