@@ -20,7 +20,7 @@ def strip_accents(text: str) -> str:
 
 
 def sort_key(row: dict) -> tuple:
-    # Orden sin acentos: "Ángel" queda junto a la A, no al final.
+    # Orden sin acentos: "Ángel" queda junto a la A, no en el final.
     return (strip_accents(row["pelicula"].strip()).lower(), row["anio"].strip())
 
 
