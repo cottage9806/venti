@@ -40,6 +40,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md site/catalog.js data/tmdb_cache.json
+          git add README.md site/catalog.js site/img data/tmdb_cache.json
           git diff --staged --quiet || git commit -m "chore: actualizar catálogo"
           git push
