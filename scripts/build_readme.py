@@ -4,8 +4,9 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-CSV_PATH = Path("catalogo.csv")
-README_PATH = Path("README.md")
+ROOT = Path(__file__).resolve().parent.parent
+CSV_PATH = ROOT / "catalogo.csv"
+README_PATH = ROOT / "README.md"
 
 BADGE_STYLE = "for-the-badge"
 BADGE_LABEL_COLOR = "0F172A"
@@ -80,7 +81,7 @@ def render_row(r: dict) -> str:
 
 
 def main():
-    with CSV_PATH.open(encoding="utf-8", newline="") as f:
+    with CSV_PATH.open(encoding="utf-8-sig", newline="") as f:
         rows = [r for r in csv.DictReader(f) if any(v.strip() for v in r.values())]
 
     rows.sort(key=sort_key)
