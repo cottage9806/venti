@@ -1,6 +1,6 @@
 import csv
 import unicodedata
-from collections import Counter, defaultdict
+from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -72,7 +72,7 @@ def render_row(r: dict) -> str:
 
     url = r["url"].strip()
     if url and url != "URL_AQUI":
-        link = f"[⬇️ **Descargar**]({url})"
+        link = f"[**Descargar**]({url})"
     else:
         link = "⏳ *Pendiente*"
 
@@ -91,12 +91,6 @@ def main():
 
     letters = sorted(grouped.keys(), key=lambda x: (x == "#", x))
     total = len(rows)
-    disponibles = sum(
-        1 for r in rows if r["url"].strip() and r["url"].strip() != "URL_AQUI"
-    )
-    pendientes = total - disponibles
-    codecs = Counter(r["codec"].strip() for r in rows if r["codec"].strip())
-    codecs_txt = " · ".join(f"`{c}` ×{n}" for c, n in codecs.most_common())
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
     nav_links = " ".join(
@@ -135,26 +129,9 @@ def main():
         '<table align="center">',
         "<tr>",
         f'<td align="center"><b>{total}</b><br><sub>Pistas</sub></td>',
-        f'<td align="center"><b>{disponibles}</b><br><sub>✅ Disponibles</sub></td>',
-        f'<td align="center"><b>{pendientes}</b><br><sub>⏳ Pendientes</sub></td>',
         f'<td align="center"><b>{len(letters)}</b><br><sub>Secciones</sub></td>',
         "</tr>",
         "</table>",
-        "",
-        "<details>",
-        "<summary><b>📖 Cómo leer las tablas</b></summary>",
-        "",
-        "| Columna | Significado |",
-        "| :--- | :--- |",
-        "| **Película** | Título y año de estreno |",
-        "| **Edición** | Versión del doblaje o del disco de origen |",
-        "| **🔊 Audio** | Códec y distribución de canales |",
-        "| **⏱️ Sync** | Cuadros por segundo y duración, para sincronizar con tu video |",
-        "| **Archivo** | Enlace de descarga, o *Pendiente* si aún no está disponible |",
-        "",
-        f"**Códecs en el catálogo:** {codecs_txt or '—'}",
-        "",
-        "</details>",
         "",
         "---",
         "",
@@ -169,7 +146,7 @@ def main():
             "",
             f"## {letter}",
             "",
-            "| 🎞️ Película | Edición | 🔊 Audio | ⏱️ Sync | 📥 Archivo |",
+            "| Película | Edición | Audio | Sync | Archivo |",
             "| :--- | :--- | :---: | :---: | :---: |",
         ]
         lines += [render_row(r) for r in items]
