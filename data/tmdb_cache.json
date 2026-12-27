@@ -620,5 +620,350 @@
   ],
   "poster_path": "/zkQmhKTszD48vEcjIfwAlqLnGSr.jpg",
   "fondo_path": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg"
+ },
+ "backrooms-2026": {
+  "tmdb_id": 1083381,
+  "titulo": "Backrooms: Sin salida",
+  "titulo_original": "Backrooms",
+  "lema": "Hay lugares que no deberían existir.",
+  "sinopsis": "Una extraña puerta aparece en el sótano de una exposición de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para salvarlo.",
+  "generos": [
+   "Terror",
+   "Misterio",
+   "Ciencia ficción"
+  ],
+  "valoracion": 7.0,
+  "runtime": 111,
+  "estreno": "2026-05-27",
+  "director": "Kane Parsons",
+  "reparto": [
+   "Chiwetel Ejiofor",
+   "Renate Reinsve",
+   "Finn Bennett",
+   "Lukita Maxwell",
+   "Mark Duplass"
+  ],
+  "poster_path": "/3YTb97zytlWRWZb7HrOiEhk4e6f.jpg",
+  "fondo_path": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg"
+ },
+ "deadpool-wolverine-2024": {
+  "tmdb_id": 533535,
+  "titulo": "Deadpool & Wolverine",
+  "titulo_original": "Deadpool & Wolverine",
+  "lema": "Acabaron juntos.",
+  "sinopsis": "Un Wade Wilson apático se esfuerza en la vida civil. Sus días como el mercenario moralmente flexible Deadpool quedaron atrás. Cuando su mundo natal se enfrenta a una amenaza existencial, Wade debe, a regañadientes, volver a la acción junto a un reacio Wolverine.",
+  "generos": [
+   "Acción",
+   "Comedia",
+   "Ciencia ficción"
+  ],
+  "valoracion": 7.6,
+  "runtime": 128,
+  "estreno": "2024-07-24",
+  "director": "Shawn Levy",
+  "reparto": [
+   "Ryan Reynolds",
+   "Hugh Jackman",
+   "Emma Corrin",
+   "Matthew Macfadyen",
+   "Dafne Keen"
+  ],
+  "poster_path": "/6aY3OzCIdxoBMYdiH5s17rWFFFA.jpg",
+  "fondo_path": "/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg"
+ },
+ "die-my-love-2025": {
+  "tmdb_id": 1033148,
+  "titulo": "Mátate, amor",
+  "titulo_original": "Die My Love",
+  "lema": "",
+  "sinopsis": "Grace, una escritora y joven madre, se va sumiendo poco a poco en la locura. Encerrada en una vieja casa en Montana, cada vez es más agitada y errática, dejando a su compañero, Jackson, cada vez más preocupado e impotente.",
+  "generos": [
+   "Drama"
+  ],
+  "valoracion": 6.1,
+  "runtime": 119,
+  "estreno": "2025-11-04",
+  "director": "Lynne Ramsay",
+  "reparto": [
+   "Jennifer Lawrence",
+   "Robert Pattinson",
+   "Sissy Spacek",
+   "LaKeith Stanfield",
+   "Nick Nolte"
+  ],
+  "poster_path": "/8sgIIVQppRC96wHW099xegCrIzw.jpg",
+  "fondo_path": "/dEkFlZzj2cb5F7SShvqkL54E4lr.jpg"
+ },
+ "doctor-strange-in-the-multiverse-of-madness-2022": {
+  "tmdb_id": 453395,
+  "titulo": "Doctor Strange en el multiverso de la locura",
+  "titulo_original": "Doctor Strange in the Multiverse of Madness",
+  "lema": "Entra en una nueva dimensión de Strange.",
+  "sinopsis": "Doctor Strange, además de recibir ayuda de aliados místicos nuevos y otros ya conocidos, atraviesa las alucinantes y peligrosas realidades alternativas del Multiverso para enfrentarse a un nuevo y misterioso adversario.",
+  "generos": [
+   "Fantasía",
+   "Acción",
+   "Aventura"
+  ],
+  "valoracion": 7.2,
+  "runtime": 126,
+  "estreno": "2022-05-04",
+  "director": "Sam Raimi",
+  "reparto": [
+   "Benedict Cumberbatch",
+   "Xochitl Gomez",
+   "Elizabeth Olsen",
+   "Chiwetel Ejiofor",
+   "Benedict Wong"
+  ],
+  "poster_path": "/PnF6nvTRGLWOiLpUYnJSYGOZHx.jpg",
+  "fondo_path": "/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg"
+ },
+ "obsession-2026": {
+  "tmdb_id": 1339713,
+  "titulo": "Obsesión",
+  "titulo_original": "Obsession",
+  "lema": "Ten cuidado con quién te gusta...",
+  "sinopsis": "Tras romper el misterioso \"Sauce de un Deseo\" para conquistar el corazón de la chica que le gusta, un romántico empedernido consigue exactamente lo que pedía, pero pronto descubre que algunos deseos tienen un precio oscuro y siniestro.",
+  "generos": [
+   "Terror",
+   "Suspense"
+  ],
+  "valoracion": 8.1,
+  "runtime": 109,
+  "estreno": "2026-05-13",
+  "director": "Curry Barker",
+  "reparto": [
+   "Michael Johnston",
+   "Inde Navarrette",
+   "Cooper Tomlinson",
+   "Megan Lawless",
+   "Andy Richter"
+  ],
+  "poster_path": "/rmCkNtzYR2xTOO3ZXmIqB5zgYdE.jpg",
+  "fondo_path": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg"
+ },
+ "pacific-rim-2013": {
+  "tmdb_id": 68726,
+  "titulo": "Titanes Del Pacífico",
+  "titulo_original": "Pacific Rim",
+  "lema": "Para luchar con monstruos, creamos monstruos.",
+  "sinopsis": "Cuando legiones de monstruosas criaturas, denominadas Kaiju, comienzan a salir del mar, se inicia una guerra que acabará con millones de vidas y que consumirá los recursos de la humanidad durante interminables años. Para combatir a los Kaiju gigantes diseñan un tipo especial de arma: enormes robots, llamados Jaegers, que son controlados simultáneamente por dos pilotos cuyas mentes están bloqueadas en un puente neural. Pero incluso los Jaegers proporcionan poca defensa ante los incansables Kaiju. A punto de la derrota, las fuerzas que defienden a la humanidad no tienen otra elección que recurrir a dos insólitos héroes: un ex piloto acabado y un aprendiz que todavía no se ha puesto a prueba. Ambos se unen para traer a un legendario pero al parecer obsoleto Jaeger del pasado. Juntos, son la última esperanza de la humanidad frente al Apocalipsis que se avecina",
+  "generos": [
+   "Acción",
+   "Ciencia ficción",
+   "Aventura"
+  ],
+  "valoracion": 7.0,
+  "runtime": 131,
+  "estreno": "2013-07-11",
+  "director": "Guillermo del Toro",
+  "reparto": [
+   "Charlie Hunnam",
+   "菊地凛子",
+   "Idris Elba",
+   "Max Martini",
+   "Clifton Collins Jr."
+  ],
+  "poster_path": "/qGu6CHagpxv1XW6Bn3sUJ9SFaH0.jpg",
+  "fondo_path": "/ig7qUy7drkEFZNCK7gi0hMn1WMN.jpg"
+ },
+ "project-hail-mary-2026": {
+  "tmdb_id": 687163,
+  "titulo": "Proyecto Fin del Mundo",
+  "titulo_original": "Project Hail Mary",
+  "lema": "Cree en el Hail Mary.",
+  "sinopsis": "El profesor de ciencias Ryland Grace despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo llegó allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está causando la extinción del sol.",
+  "generos": [
+   "Ciencia ficción",
+   "Aventura",
+   "Comedia"
+  ],
+  "valoracion": 8.6,
+  "runtime": 156,
+  "estreno": "2026-03-15",
+  "director": "Phil Lord",
+  "reparto": [
+   "Ryan Gosling",
+   "Sandra Hüller",
+   "James Ortiz",
+   "Lionel Boyce",
+   "Milana Vayntrub"
+  ],
+  "poster_path": "/zpDlbF2dvGKoOQ4aibUa8Z25k1f.jpg",
+  "fondo_path": "/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg"
+ },
+ "ratatouille-2007": {
+  "tmdb_id": 2062,
+  "titulo": "Ratatouille",
+  "titulo_original": "Ratatouille",
+  "lema": "Él se muere por ser un chef.",
+  "sinopsis": "Remy, una simpática rata, sueña en convertirse en un chef que pueda crear sus obras culinarias a su gusto. Pero cuando termina en la alcantarilla debajo de uno de los mejores restaurantes de París, el Roedor Gourmet, se encuentra en el lugar ideal para hacer realidad su sueño.",
+  "generos": [
+   "Animación",
+   "Comedia",
+   "Familia",
+   "Fantasía"
+  ],
+  "valoracion": 7.9,
+  "runtime": 110,
+  "estreno": "2007-06-28",
+  "director": "Brad Bird",
+  "reparto": [
+   "Patton Oswalt",
+   "Lou Romano",
+   "Ian Holm",
+   "Brian Dennehy",
+   "Peter Sohn"
+  ],
+  "poster_path": "/nGUelOVetiRpY2wTBMHTbrTIGYC.jpg",
+  "fondo_path": "/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg"
+ },
+ "superbad-2007": {
+  "tmdb_id": 8363,
+  "titulo": "Supercool",
+  "titulo_original": "Superbad",
+  "lema": "¡Ven y toma algo!",
+  "sinopsis": "En una de sus últimas noches como estudiantes de instituto, Evan y Seth , dos amigos inadaptados, tropezarán con diversas dificultades para comprar bebidas para una fiesta a la que han invitado a las chicas de sus sueños. En su peripecia les acompañará el indescriptible McLovin, otro inadaptado que acaba de comprarse un carnet falso para que le sirva de salvoconducto en la compra de alcohol.",
+  "generos": [
+   "Comedia"
+  ],
+  "valoracion": 7.3,
+  "runtime": 118,
+  "estreno": "2007-08-17",
+  "director": "Greg Mottola",
+  "reparto": [
+   "Jonah Hill",
+   "Michael Cera",
+   "Christopher Mintz-Plasse",
+   "Bill Hader",
+   "Seth Rogen"
+  ],
+  "poster_path": "/hx6sr6iMpqy2uxs7Gl6Kdq7jwLH.jpg",
+  "fondo_path": "/coru98UcFBzJIU7bxZguxaePgu0.jpg"
+ },
+ "supergirl-2026": {
+  "tmdb_id": 1081003,
+  "titulo": "Supergirl",
+  "titulo_original": "Supergirl",
+  "lema": "Verdad. Justicia. Lo que sea.",
+  "sinopsis": "Mientras celebra su cumpleaños número 21, Kara Zor-El viaja por la galaxia con su perro Krypto, durante el cual conoce a la joven Ruthye Marye Knoll y emprende una \"búsqueda asesina de venganza\".",
+  "generos": [
+   "Acción",
+   "Aventura",
+   "Ciencia ficción"
+  ],
+  "valoracion": 6.6,
+  "runtime": 108,
+  "estreno": "2026-06-24",
+  "director": "Craig Gillespie",
+  "reparto": [
+   "Milly Alcock",
+   "Eve Ridley",
+   "Matthias Schoenaerts",
+   "Jason Momoa",
+   "David Krumholtz"
+  ],
+  "poster_path": "/xhei2GX9L2H1eQlrHeFw44VNLd1.jpg",
+  "fondo_path": "/54KIfdTEzOliHDKx0OkzYGqAICx.jpg"
+ },
+ "the-devil-wears-prada-2006": {
+  "tmdb_id": 350,
+  "titulo": "El diablo viste a la moda",
+  "titulo_original": "The Devil Wears Prada",
+  "lema": "Les presentamos a Andy Sachs. Un millón de chicas darían lo que fuera por tener su trabajo. Ella no es una de ellas.",
+  "sinopsis": "Una joven del Medio Oeste se encuentra con una situación mucho más complicada de lo que esperaba cuando se muda a Nueva York para convertirse en escritora y termina siendo la asistente de la tiránica y extravagante editora en jefe de una importante revista de moda.",
+  "generos": [
+   "Drama",
+   "Comedia"
+  ],
+  "valoracion": 7.4,
+  "runtime": 109,
+  "estreno": "2006-06-29",
+  "director": "David Frankel",
+  "reparto": [
+   "Meryl Streep",
+   "Anne Hathaway",
+   "Emily Blunt",
+   "Stanley Tucci",
+   "Simon Baker"
+  ],
+  "poster_path": "/jrb2N2shjCCxsZBkc9Y4O3MccaT.jpg",
+  "fondo_path": "/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg"
+ },
+ "the-devil-wears-prada-2-2026": {
+  "tmdb_id": 1314481,
+  "titulo": "El diablo viste a la moda 2",
+  "titulo_original": "The Devil Wears Prada 2",
+  "lema": "Los íconos reinan para siempre.",
+  "sinopsis": "Sigue la lucha de Miranda Priestly contra Emily Charlton, su ex asistente convertida en ejecutiva rival, mientras compiten por los ingresos por publicidad en medio de la decadencia de los medios impresos y Miranda se acerca a la jubilación.",
+  "generos": [
+   "Comedia",
+   "Drama"
+  ],
+  "valoracion": 7.0,
+  "runtime": 119,
+  "estreno": "2026-04-29",
+  "director": "David Frankel",
+  "reparto": [
+   "Meryl Streep",
+   "Anne Hathaway",
+   "Emily Blunt",
+   "Stanley Tucci",
+   "Kenneth Branagh"
+  ],
+  "poster_path": "/21dtgk3LLCZ1azQc0vLjHHLzJRu.jpg",
+  "fondo_path": "/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg"
+ },
+ "the-end-of-oak-street-2026": {
+  "tmdb_id": 1101383,
+  "titulo": "El final de la Calle Oak",
+  "titulo_original": "The End of Oak Street",
+  "lema": "Sobrevive al verano.",
+  "sinopsis": "Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.",
+  "generos": [
+   "Ciencia ficción",
+   "Misterio",
+   "Suspense"
+  ],
+  "valoracion": 6.9,
+  "runtime": 100,
+  "estreno": "2026-08-12",
+  "director": "David Robert Mitchell",
+  "reparto": [
+   "Anne Hathaway",
+   "Ewan McGregor",
+   "Maisy Stella",
+   "Christian Convery",
+   "Jordan Alexa Davis"
+  ],
+  "poster_path": "/gaW5bvDp1B8gQraGFNSJNSemKwo.jpg",
+  "fondo_path": "/w9AiymbmQGt3jdtsm78HdfKkChy.jpg"
+ },
+ "the-ribbon-hero-2026": {
+  "tmdb_id": 1679730,
+  "titulo": "La heroína del moño",
+  "titulo_original": "THE RIBBON HERO リボンヒーロー",
+  "lema": "",
+  "sinopsis": "Cuando el Nergal destruye su reino, la princesa Sapphire despierta sus poderes como la heroína del moño y lucha para evitar que su nuevo hogar sufra el mismo destino.",
+  "generos": [
+   "Animación",
+   "Fantasía",
+   "Drama",
+   "Acción"
+  ],
+  "valoracion": 6.5,
+  "runtime": 112,
+  "estreno": "2026-08-07",
+  "director": "五十嵐祐貴",
+  "reparto": [
+   "サーヤ",
+   "小林星蘭",
+   "内山昂輝",
+   "新谷真弓",
+   "壤晴彦"
+  ],
+  "poster_path": "/79APJkTug1OzTrTtTmSmy2TgSuU.jpg",
+  "fondo_path": "/8SEb8rEZ9DYqBT7U3FI5nBOS1lV.jpg"
  }
 }
